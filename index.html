@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Event Management System</h1>
+  </header>
+
+  <section class="filter-section">
+    <label for="filter">Filter by Category:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="fashion">Fashion Show</option>
+      <option value="exhibition">Exhibition</option>
+      <option value="workshop">Workshop</option>
+    </select>
+  </section>
+
+  <section class="event-list" id="eventList">
+    <!-- Events will be dynamically loaded here -->
+  </section>
+
+  <!-- Registration Modal -->
+  <div id="registerModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2>Register for Event</h2>
+      <form id="registerForm">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="phone" placeholder="Phone Number" required />
+        <button type="submit">Submit</button>
+      </form>
+      <p id="successMsg" class="hidden">🎉 Registration Successful!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
